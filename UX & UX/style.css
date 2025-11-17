@@ -1,0 +1,55 @@
+@media (min-width: 300px) {
+
+}
+
+/* Base styles - Mobile First */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f8ff;
+  color: #003366;
+  text-align: center;
+}
+
+header hr {
+  border: none;
+  height: 2px;
+  background-color: #3399ff;
+  margin: 20px 0;
+}
+
+header h1 {
+  font-size: 24px;
+  margin: 10px 0;
+}
+
+header h3 {
+  font-size: 18px;
+  margin: 5px 0 15px 0;
+  color: #0066cc;
+}
+
+header ul {
+  list-style: none;
+  padding: 0;
+}
+
+header ul li {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+/* Footer */
+.footer {
+  background-color: #003366;
+  color: #fff;
+  padding: 15px 0;
+}
+
+.footer-copy {
+  margin: 0;
+  font-size: 14px;
+}
+
+
